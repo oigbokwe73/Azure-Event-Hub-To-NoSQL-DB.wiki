@@ -1,5 +1,6 @@
 Welcome to the Azure-Event-Hub-To-NoSQL-DB wiki!
-`{
+```json
+{
       "Key": "CreateCSVBatchFilesForProcessing",
       "Type": "Xenhey.BPM.Core.Processes.CSVProcess",
       "Async": "false",
@@ -39,4 +40,4 @@ Welcome to the Azure-Event-Hub-To-NoSQL-DB wiki!
         }
       ]
     }
-`
+```
